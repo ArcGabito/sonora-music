@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SonoraMusic.Test")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c4bbc633b74c9d45d47acbca1b1c2049607bafdd")]
 [assembly: System.Reflection.AssemblyProductAttribute("SonoraMusic.Test")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SonoraMusic.Test")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
