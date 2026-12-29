@@ -1,6 +1,6 @@
 <Solution>
   <Folder Name="/core/">
     <Project Path="core/SonoraMusic.App/SonoraMusic.App.csproj" />
-    <Project Path="core/SonoraMusic.Test/SonoraMusic.Test.csproj" />
+    <Project Path="test/SonoraMusic.Test/SonoraMusic.Test.csproj" />
   </Folder>
 </Solution>

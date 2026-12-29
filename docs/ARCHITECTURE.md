@@ -56,33 +56,6 @@ La aplicación combina:
 
 ---
 
-## PLAN DE DESARROLLO (ROADMAP)
-
-### Fase 1: MVP (Minimally Viable Product) - Prioridad Alta
-- [x] WPF Application scaffold (.NET SDK)
-- [x] Music model con metadatos básicos
-- [ ] Player básico (reproducir, pausar)
-- [ ] Library scan básico
-- [ ] Settings persistence
-
----
-
-## PLAN DE DESARROLLO FASES FUTURAS
-
-### Fase 2: Mejoras de Rendimiento y UX
-- Optimización de escaneo de biblioteca
-- Cache local para metadatos
-- Notificaciones en tiempo real
-- Mejor diseño UI/UX
-
-### Fase 3: Funcionalidades Avanzadas
-- Sync con Spotify, Apple Music
-- Creación de playlists colaborativas
-- Modo offline completo
-- Análisis de música y estadísticas
-
----
-
 ## TECNOLOGÍAS UTILIZADAS
 
 | Componente | Tecnología | Versión |
