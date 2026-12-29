@@ -1,6 +1,6 @@
 # SONORA MUSIC - FEATURES
 
-1. Archivos
+1. Archivos (Logica Backend)
 
 - Importar archivos locales en Carpeta de Música
 - Escanear y sincronizar el directorio de Música con la base de datos SQLite
@@ -45,10 +45,3 @@
 - Tema claro/oscuro
 - Poder modificar el colores/tema de de la aplicación
 - Poder cambiar la portada principal
-
-7. Monetización
-
-- Plan Premium
-- Paddle como Merchand of Record para Suscripciones
-- Almacenamiento en la Nube
-- Sincronización entre dispositivos
