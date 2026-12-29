@@ -1,14 +1,94 @@
 # Build outputs
+build/
 bin/
 obj/
-
-# User-specific files
-.vs/
 *.user
 *.suo
+*.sln.csproj.user
+projectReferences.props
+projectReferences.targets
+
+# User-specific files
+.vs/</p>*
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vspscc
+*.userDocState
+[!MSBuild]*
 
 # OS-generated files
 .DS_Store
+.DS_Store?  
+.DS_Store* 
+.SfFix.bin
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.AppleDouble
+.LSOverride
+._*
+.corenschemas
+IconCache
+IconCache-
+iconclass
+IconThemeCaches
+iconkind
 
 # Local Ollama agent
 /script.sh
+
+# .NET specific
+*.pidb
+*.mdb
+*.vsixmanifest
+*.csproj.nuget.dbs
+*.nuget/*
+
+# Blazor Hybrid specific
+appsettings.Development.json
+wwwroot/*.json
+NativeAssets/</p>*/apphost.dll
+NativeAssets/</p>*.dll
+NativeAssets/</p>*.exe
+NativeAssets/</p>*.pdb
+
+# Test (xUnit) specific
+test-results/</p>*
+testresults/*
+
+# Logs
+*.log
+logs/*
+
+# IDE navigation and other files
+*.sql
+*.db
+*.sff
+*.tf
+
+# Docker
+Dockerfile*</p>
+.docker/
+
+# NuGet cache (optional - keep if you want to share cache between projects)
+nuget/
+
+# macOS specific
+__MACOSX/**/.*
+
+# Windows temporary files
+~$ 
+.DS_Store
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*~
+.svn/
+.gitattributes
+!.gitignore
+!build.sh
+!
