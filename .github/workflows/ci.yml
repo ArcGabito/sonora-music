@@ -1,6 +1,14 @@
 name: Continuous Integration
 
-on: [push, pull_request]
+on:
+  push:
+    paths:
+      - 'core/**'
+      - 'test/**'
+  pull_request:
+    paths:
+      - 'core/**'
+      - 'test/**'
 
 jobs:
   build-and-test:
