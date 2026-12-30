@@ -36,9 +36,6 @@ iconclass
 IconThemeCaches
 iconkind
 
-# Local Ollama agent
-/script.sh
-
 # .NET specific
 *.pidb
 *.mdb
